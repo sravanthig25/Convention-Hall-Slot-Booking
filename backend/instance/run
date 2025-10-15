@@ -1,0 +1,8 @@
+backend 
+D:\mini_project\convention_hall> cd backend
+PS D:\mini_project\convention_hall\backend> python init_db.py
+ python check_database.py
+ python app.py
+ frontend
+ D:\mini_project\convention_hall> cd frontend
+ npm start
